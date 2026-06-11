@@ -1,4 +1,34 @@
-*
-!*.html
-!output/screenshots/*.png
-!.gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 数据缓存（K线、行情数据）
+cache/
+
+# 回测输出（CSV/JSON数据量太大）
+output/backtest/*.csv
+output/backtest/*.json
+
+# 临时文件
+_tmp_*
+*.tmp
+debug_out.txt
+
+# Agent 消息
+agent_msgs/
+
+# IDE / 项目配置
+.workbuddy/
+.vscode/
+.idea/
+
+# 调试脚本
+check_*.py
+compare_*.py
+debug_*.py
+batch_query*.py
+extract_*.py
+create_note.*
+dl_docs.*
